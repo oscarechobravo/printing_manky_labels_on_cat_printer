@@ -5,6 +5,7 @@ import logging
 import sys
 import os
 import numpy as np
+import tc
 
 from catprinter import logger
 from catprinter import cmds
@@ -85,6 +86,7 @@ def main():
         return
 
     try:
+        tc.tt_image_create(filename)
         bin_img_bool = read_img(
             args.filename,
             cmds.PRINTER_WIDTH_PIXELS,
