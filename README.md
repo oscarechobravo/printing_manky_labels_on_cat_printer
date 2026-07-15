@@ -8,6 +8,7 @@ Make manky labels with your cat printer to tell stories about the stories that t
 ```bash 
 $ python3 print.py test.png
 ```
+Modify artbot.club to tell new and different stories.
 
 
 ORiGInal README continues:
