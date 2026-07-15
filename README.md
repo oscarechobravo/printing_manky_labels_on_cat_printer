@@ -3,7 +3,7 @@ PRAISE THE ORIGIN [MXW01-catprinter](https://github.com/jeremy46231/MXW01-catpri
 Make manky labels with your cat printer to tell stories about the stories that the stains on our tea towels leave behind.
 
 1. pull this code
-2. install python3 dependencies
+2. follow the SETUP instructions below then install extra python3 dependencies (Pillow)
 3. print and rip to your heart's content: 
 ```bash 
 $ python3 print.py test.png
