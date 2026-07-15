@@ -6,7 +6,7 @@ Make manky labels with your cat printer to tell stories about the stories that t
 2. install python3 dependencies
 3. print and rip to your heart's content: 
 ```bash 
-$python3 print.py test.png
+$ python3 print.py test.png
 ```
 
 
