@@ -4,7 +4,10 @@ Make manky labels with your cat printer to tell stories about the stories that t
 
 1. pull this code
 2. install python3 dependencies
-3. print and rip to your heart's content: ```bash $python3 print.py test.png
+3. print and rip to your heart's content: 
+```bash 
+$python3 print.py test.png
+```
 
 
 ORiGInal README continues:
