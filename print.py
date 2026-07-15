@@ -5,7 +5,7 @@ import logging
 import sys
 import os
 import numpy as np
-import tc
+import manky_text_to_image
 
 from catprinter import logger
 from catprinter import cmds
@@ -86,7 +86,7 @@ def main():
         return
 
     try:
-        tc.tt_image_create(filename)
+        manky_text_to_image.tt_image_create(filename)
         bin_img_bool = read_img(
             args.filename,
             cmds.PRINTER_WIDTH_PIXELS,

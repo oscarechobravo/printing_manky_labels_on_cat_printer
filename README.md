@@ -1,3 +1,14 @@
+PRAISE THE ORIGIN [MXW01-catprinter](https://github.com/jeremy46231/MXW01-catprinter) THAT I FORKED. PRAISE [Jeremy](https://github.com/jeremy46231/) for their code. THANK YOU FOR YOUR GREAT CATPRINTER SCRIPT THAT I HAVE BASTARDISED.
+
+Make manky labels with your cat printer to tell stories about the stories that the stains on our tea towels leave behind.
+
+1. pull this code
+2. install python3 dependencies
+3. print and rip to your heart's content: $ python3 print.py test.png
+
+
+ORiGInal README continues:
+
 ![Cat Printer](./media/hackoclock.jpg)
 
 This project allows you to use the MXW01 thermal cat printer with Python. It
